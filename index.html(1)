@@ -1,0 +1,33 @@
+<!-- CERTIFICATIONS -->
+<section class="section" id="certifications">
+    <div class="section-heading">
+        <p class="small-heading">PROFESSIONAL DEVELOPMENT</p>
+        <h2>My <span>Certifications</span></h2>
+    </div>
+
+    <div class="experience-card">
+
+        <div class="experience-top">
+            <div>
+                <h3>Master in Professional Accounting</h3>
+                <p>Apollo Computer Education</p>
+            </div>
+            <span class="experience-tag">Certification</span>
+        </div>
+
+        <p class="experience-intro">
+            Professional accounting certification.
+        </p>
+
+        <div style="margin-top:24px; padding-top:22px; border-top:1px solid #344364;">
+            <h3>Diploma in Entrepreneurship Development</h3>
+            <p style="color:#38bdf8;">AICTE</p>
+        </div>
+
+        <div style="margin-top:24px; padding-top:22px; border-top:1px solid #344364;">
+            <h3>Business Analysis &amp; Process Management</h3>
+            <p style="color:#38bdf8;">Coursera</p>
+        </div>
+
+    </div>
+</section>
