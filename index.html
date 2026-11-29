@@ -1,0 +1,793 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monika M | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --purple: #a78bfa;
+    --blue: #38bdf8;
+    --dark: #0b1020;
+    --card: #151d33;
+    --text: #cbd5e1;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--dark);
+    color: white;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #0b1020f5;
+    border-bottom: 1px solid #26314b;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.logo span, .section-heading span {
+    color: var(--purple);
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--text);
+    font-size: 13px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--purple);
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 88vh;
+    padding: 90px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background:
+    radial-gradient(circle at 85% 30%, #38245e, transparent 35%),
+    linear-gradient(135deg, #0b1020, #111a35);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome, .small-heading {
+    color: var(--blue);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.hero h2 {
+    color: #c4b5fd;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.hero-description {
+    color: var(--text);
+    margin: 25px 0;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.primary {
+    background: linear-gradient(90deg, #8b5cf6, #6366f1);
+}
+
+.secondary {
+    border: 1px solid var(--purple);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #8b5cf655;
+}
+
+.hero-card {
+    background: linear-gradient(145deg, #1b2745, #151d33);
+    border: 1px solid #475477;
+    border-radius: 25px;
+    padding: 40px;
+    min-width: 260px;
+    text-align: center;
+    box-shadow: 0 20px 60px #0005;
+}
+
+.profile-circle {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8b5cf6, #38bdf8);
+    display: grid;
+    place-items: center;
+    margin: auto auto 20px;
+    font-size: 65px;
+    font-weight: 700;
+}
+
+.hero-card p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 85px 10%;
+}
+
+.alternate {
+    background: #11182b;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+/* ABOUT */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-text h3 {
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.about-text p {
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.about-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.detail-box {
+    padding: 25px 12px;
+    background: var(--card);
+    border: 1px solid #2b3858;
+    border-radius: 12px;
+    text-align: center;
+    transition: .3s;
+}
+
+.detail-box:hover, .skill-card:hover,
+.experience-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--purple);
+}
+
+.detail-box h3 {
+    font-size: 26px;
+    color: var(--purple);
+}
+
+.detail-box p {
+    color: var(--text);
+    font-size: 12px;
+}
+
+/* EDUCATION */
+
+.timeline {
+    max-width: 800px;
+    margin: auto;
+    border-left: 2px solid var(--purple);
+    padding-left: 35px;
+}
+
+.timeline-item {
+    position: relative;
+    background: var(--card);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 28px;
+    border: 1px solid #283551;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -44px;
+    top: 30px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--purple);
+    box-shadow: 0 0 15px var(--purple);
+}
+
+.year {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.timeline-item h3 {
+    margin: 8px 0;
+    font-size: 19px;
+}
+
+.timeline-item h4 {
+    color: #c4b5fd;
+    font-weight: 500;
+}
+
+.timeline-item p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.achievement {
+    color: #fbbf24 !important;
+    margin-top: 8px;
+}
+
+/* EXPERIENCE */
+
+.experience-card {
+    max-width: 900px;
+    margin: auto;
+    background: var(--card);
+    border: 1px solid #344364;
+    border-radius: 18px;
+    padding: 35px;
+    transition: .3s;
+}
+
+.experience-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.experience-top h3 {
+    font-size: 23px;
+}
+
+.experience-top p {
+    color: var(--blue);
+    font-size: 14px;
+}
+
+.experience-tag {
+    background: #493584;
+    color: #e9ddff;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.experience-intro {
+    color: var(--text);
+    margin: 25px 0;
+}
+
+.experience-card h4 {
+    color: var(--purple);
+    margin-bottom: 12px;
+}
+
+.experience-card ul, .skill-card ul {
+    padding-left: 20px;
+    color: var(--text);
+}
+
+.experience-card li, .skill-card li {
+    margin-bottom: 10px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #2b3858;
+    transition: .3s;
+}
+
+.skill-card h3 {
+    color: var(--purple);
+    margin-bottom: 18px;
+}
+
+/* ACTIVITIES */
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.activity-card {
+    padding: 22px 12px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid #2b3858;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.activity-card:hover {
+    background: #29234a;
+    transform: scale(1.04);
+}
+
+.activity-note {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--text);
+}
+
+/* CONTACT */
+
+.contact-section {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #211b45, #102c48);
+}
+
+.contact-section h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.contact-section > p:not(.small-heading) {
+    color: var(--text);
+    margin: 15px auto 25px;
+    max-width: 600px;
+}
+
+.contact-details {
+    margin-top: 35px;
+    color: #dbeafe;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #070b16;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media(max-width: 600px) {
+    .section {
+        padding: 60px 7%;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+
+    .hero-card {
+        width: 100%;
+    }
+
+    .skills-grid, .activities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2,
+    .contact-section h2 {
+        font-size: 28px;
+    }
+
+    .nav-links {
+        gap: 10px 15px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .experience-card {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+<nav>
+    <a href="#home" class="logo">Monika<span>.</span></a>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hello, I'm <span>Monika M</span></h1>
+
+        <h2>B.Com Student | Aspiring Finance Professional</h2>
+
+        <p class="hero-description">
+            A dedicated and enthusiastic commerce student with
+            a strong interest in finance, accounting and business
+            management. Passionate about learning, solving problems
+            and turning opportunities into meaningful experiences.
+        </p>
+
+        <div class="buttons">
+            <a href="#about" class="btn primary">Explore My Profile</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="hero-card">
+        <div class="profile-circle">M</div>
+        <h2>Monika M</h2>
+        <p>Commerce Student</p>
+        <p>Finance | Accounting | Business</p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="section-heading">
+        <p class="small-heading">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+    </div>
+
+    <div class="about-content">
+        <div class="about-text">
+            <h3>A Little About My Journey</h3>
+
+            <p>
+                I am currently pursuing my Bachelor of Commerce at
+                Ethiraj College for Women. I am passionate about
+                developing my knowledge in finance, accounting,
+                entrepreneurship and business operations.
+            </p>
+
+            <p>
+                During my internship at Larsen & Toubro Limited,
+                I gained practical exposure to finance, accounts
+                and internal audit. I had the opportunity to review
+                vouchers, assist with financial documentation and
+                understand business operations.
+            </p>
+
+            <p>
+                I believe in continuous learning, teamwork,
+                adaptability and making the most of every opportunity
+                to grow both personally and professionally.
+            </p>
+        </div>
+
+        <div class="about-details">
+            <div class="detail-box">
+                <h3>81.25%</h3>
+                <p>Current College CGPA</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>95.17%</h3>
+                <p>Class 12 Score</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>L&T</h3>
+                <p>Internship Experience</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>3</h3>
+                <p>Languages Known</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section alternate" id="education">
+    <div class="section-heading">
+        <p class="small-heading">MY ACADEMIC BACKGROUND</p>
+        <h2>My <span>Education</span></h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <span class="year">2023 – Present</span>
+            <h3>Bachelor of Commerce (B.Com)</h3>
+            <h4>Ethiraj College for Women</h4>
+            <p>CGPA: 81.25% (up to 4th semester)</p>
+        </div>
+
+        <div class="timeline-item">
+            <span class="year">2022 – 2023</span>
+            <h3>Higher Secondary – Class 12</h3>
+            <h4>Union Christian Matriculation Higher Secondary School</h4>
+            <p>Score: 95.17%</p>
+            <p class="achievement">★ Secured Second Rank in School</p>
+        </div>
+
+        <div class="timeline-item">
+            <span class="year">2021 – 2022</span>
+            <h3>Higher Secondary – Class 11</h3>
+            <h4>Union Christian Matriculation Higher Secondary School</h4>
+            <p>Score: 93.17%</p>
+        </div>
+
+        <div class="timeline-item">
+            <span class="year">2020 – 2021</span>
+            <h3>SSLC – Class 10</h3>
+            <h4>Union Christian Matriculation Higher Secondary School</h4>
+        </div>
+
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+    <div class="section-heading">
+        <p class="small-heading">PRACTICAL LEARNING</p>
+        <h2>Internship <span>Experience</span></h2>
+    </div>
+
+    <div class="experience-card">
+        <div class="experience-top">
+            <div>
+                <h3>Larsen & Toubro Limited</h3>
+                <p>Finance, Accounts & Internal Audit Department</p>
+            </div>
+            <span class="experience-tag">Internship</span>
+        </div>
+
+        <p class="experience-intro">
+            Gained valuable practical exposure to finance,
+            accounting procedures and business operations.
+        </p>
+
+        <h4>Key Responsibilities & Learnings</h4>
+
+        <ul>
+            <li>Reviewed previous year's vouchers and identified errors.</li>
+            <li>Provided recommendations based on voucher reviews.</li>
+            <li>Prepared documentation for LRA, final bills and outstanding payments.</li>
+            <li>Learned about Stores Management and CMRL ECV 2 site operations.</li>
+            <li>Gained exposure to LMPO cash flow, tenders, quotations,
+                ACE, JCR and an overview of AS 7.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section alternate" id="skills">
+    <div class="section-heading">
+        <p class="small-heading">WHAT I BRING</p>
+        <h2>My <span>Skills</span></h2>
+    </div>
+
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>Microsoft Excel</li>
+                <li>Microsoft PowerPoint</li>
+                <li>Microsoft Word</li>
+                <li>Tally Prime – Beginner</li>
+            </ul>
+        </div>
+
+        <div class="skill-card">
+            <h3>Professional Skills</h3>
+            <ul>
+                <li>Communication</li>
+                <li>Team Collaboration</li>
+                <li>Time Management</li>
+                <li>Adaptability & Flexibility</li>
+            </ul>
+        </div>
+
+        <div class="skill-card">
+            <h3>Languages</h3>
+            <ul>
+                <li>English – Proficient</li>
+                <li>Tamil – Proficient</li>
+                <li>French – Basic</li>
+            </ul>
+        </div>
+
+        <div class="skill-card">
+            <h3>Additional Qualification</h3>
+            <ul>
+                <li>Diploma in Entrepreneurship Development by AICTE</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section class="section" id="activities">
+    <div class="section-heading">
+        <p class="small-heading">BEYOND ACADEMICS</p>
+        <h2>Activities & <span>Interests</span></h2>
+    </div>
+
+    <div class="activities-grid">
+        <div class="activity-card">🤝 Rotaract Club</div>
+        <div class="activity-card">❤️ Red Ribbon Club</div>
+        <div class="activity-card">💡 E-Cell</div>
+        <div class="activity-card">🌍 Alert Golden Army</div>
+        <div class="activity-card">📸 Photography</div>
+        <div class="activity-card">🎨 Art & Craft</div>
+        <div class="activity-card">🎬 Photo & Video Editing</div>
+        <div class="activity-card">🏏 Cricket</div>
+        <div class="activity-card">💗 Volunteering</div>
+    </div>
+
+    <p class="activity-note">
+        Actively participated in college events, social initiatives
+        and donation drives.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+    <p class="small-heading">LET'S CONNECT</p>
+
+    <h2>Have an Opportunity in Mind?</h2>
+
+    <p>
+        I am always open to learning, connecting with professionals
+        and exploring opportunities to grow.
+    </p>
+
+    <a href="mailto:sonumonika2005@gmail.com" class="btn primary">
+        Get In Touch
+    </a>
+
+    <div class="contact-details">
+        <p>Email: sonumonika2005@gmail.com</p>
+        <p>Phone: +91 9176031088</p>
+        <p>Location: Chennai, India</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Monika M | Designed with Passion and Creativity.</p>
+</footer>
+
+</body>
+</html>
