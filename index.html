@@ -1,4 +1,4 @@
-                                                                                                                                                                                                                        
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +6,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Monika M's professional portfolio - Commerce student interested in finance, accounting and business.">
 <title>Monika M | Portfolio</title>
-
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
@@ -85,7 +84,6 @@ section {
 }
 
 /* HERO SECTION */
-
 .hero {
     min-height: 88vh;
     padding: 90px 10%;
@@ -94,8 +92,8 @@ section {
     align-items: center;
     gap: 50px;
     background:
-    radial-gradient(circle at 85% 30%, #38245e, transparent 35%),
-    linear-gradient(135deg, #0b1020, #111a35);
+        radial-gradient(circle at 85% 30%, #38245e, transparent 35%),
+        linear-gradient(135deg, #0b1020, #111a35);
 }
 
 .hero-content {
@@ -159,37 +157,32 @@ section {
     box-shadow: 0 8px 25px #8b5cf655;
 }
 
-/* PROFILE CARD */
-
+/* PROFILE CARD: PHOTO FILLS THE COMPLETE NAVY RECTANGLE */
 .hero-card {
-    background: linear-gradient(145deg, #1b2745, #151d33);
-    border: 1px solid #475477;
+    width: 360px;
+    height: 440px;
+    padding: 0;
     border-radius: 25px;
-    padding: 40px;
-    min-width: 260px;
-    text-align: center;
+    overflow: hidden;
+    border: 1px solid #475477;
+    background: #151d33;
     box-shadow: 0 20px 60px #0005;
+    flex: 0 0 360px;
 }
 
 .profile-photo {
-    width: 150px;
-    height: 180px;
-    object-fit: cover;
-    object-position: center top;
     display: block;
-    margin: 0 auto 20px;
-    border-radius: 16px;
-    border: 3px solid var(--purple);
-    box-shadow: 0 10px 28px #0006;
-}
-
-.hero-card p {
-    color: var(--text);
-    font-size: 13px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    border: 0;
+    border-radius: 0;
+    margin: 0;
+    box-shadow: none;
 }
 
 /* COMMON SECTIONS */
-
 .section {
     padding: 85px 10%;
 }
@@ -209,7 +202,6 @@ section {
 }
 
 /* ABOUT SECTION */
-
 .about-content {
     display: grid;
     grid-template-columns: 1.3fr 1fr;
@@ -260,7 +252,6 @@ section {
 }
 
 /* EDUCATION */
-
 .timeline {
     max-width: 800px;
     margin: auto;
@@ -316,7 +307,6 @@ section {
 }
 
 /* EXPERIENCE */
-
 .experience-card {
     max-width: 900px;
     margin: auto;
@@ -373,7 +363,6 @@ section {
 }
 
 /* SKILLS */
-
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -394,7 +383,6 @@ section {
 }
 
 /* ACTIVITIES */
-
 .activities-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -422,7 +410,6 @@ section {
 }
 
 /* CONTACT */
-
 .contact-section {
     text-align: center;
     padding: 85px 20px;
@@ -447,7 +434,6 @@ section {
 }
 
 /* FOOTER */
-
 footer {
     text-align: center;
     padding: 20px;
@@ -456,9 +442,8 @@ footer {
     font-size: 13px;
 }
 
-/* MOBILE RESPONSIVENESS */
-
-@media(max-width: 900px) {
+/* TABLET */
+@media (max-width: 900px) {
     .hero {
         flex-direction: column;
         text-align: center;
@@ -481,9 +466,15 @@ footer {
         flex-wrap: wrap;
         justify-content: center;
     }
+
+    .hero-card {
+        flex: 0 1 auto;
+        width: min(360px, 100%);
+    }
 }
 
-@media(max-width: 600px) {
+/* MOBILE */
+@media (max-width: 600px) {
     .section {
         padding: 60px 7%;
     }
@@ -494,6 +485,8 @@ footer {
 
     .hero-card {
         width: 100%;
+        max-width: 360px;
+        height: 420px;
     }
 
     .skills-grid,
@@ -523,12 +516,9 @@ footer {
 
 <body>
 
-<!-- NAVIGATION -->
-
 <header>
 <nav>
     <a href="#home" class="logo">Monika<span>.</span></a>
-
     <ul class="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -542,127 +532,78 @@ footer {
 </nav>
 </header>
 
-<!-- HOME -->
-
 <section class="hero" id="home">
-
     <div class="hero-content">
-
         <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-
         <h1>Hello, I'm <span>Monika M</span></h1>
-
         <h2>B.Com Student | Aspiring Finance Professional</h2>
-
         <p class="hero-description">
             A dedicated and enthusiastic commerce student with
             a strong interest in finance, accounting and business
             management. Passionate about learning, solving problems
             and turning opportunities into meaningful experiences.
         </p>
-
         <div class="buttons">
             <a href="#about" class="btn primary">Explore My Profile</a>
             <a href="#contact" class="btn secondary">Contact Me</a>
         </div>
-
     </div>
 
-    
-<div class="hero-card">
-
-   <img src="./profile.jpeg.png"
-     alt="Monika Profile Photo"
-     class="profile-photo">
-</div>
-
-
+    <div class="hero-card">
+        <img src="./profile.jpeg.png"
+             alt="Monika Profile Photo"
+             class="profile-photo">
+    </div>
 </section>
 
-<!-- ABOUT -->
-
 <section class="section" id="about">
-
     <div class="section-heading">
         <p class="small-heading">GET TO KNOW ME</p>
         <h2>About <span>Me</span></h2>
     </div>
-
     <div class="about-content">
-
         <div class="about-text">
-
             <h3>A Little About My Journey</h3>
-
             <p>
                 I am currently pursuing my Bachelor of Commerce at
                 Ethiraj College for Women. I am passionate about
                 developing my knowledge in finance, accounting,
                 entrepreneurship and business operations.
             </p>
-
             <p>
-                During my internship at Larsen & Toubro Limited,
+                During my internship at Larsen &amp; Toubro Limited,
                 I gained practical exposure to finance, accounts
                 and internal audit. I had the opportunity to review
                 vouchers, assist with financial documentation and
                 understand business operations.
             </p>
-
             <p>
                 I believe in continuous learning, teamwork,
                 adaptability and making the most of every opportunity
                 to grow both personally and professionally.
             </p>
-
         </div>
-
         <div class="about-details">
-
-            <div class="detail-box">
-                <h3>86.7%</h3>
-                <p>Current College Percentage</p>
-            </div>
-
-            <div class="detail-box">
-                <h3>95.17%</h3>
-                <p>Class 12 Score</p>
-            </div>
-
-            <div class="detail-box">
-                <h3>L&T</h3>
-                <p>Internship Experience</p>
-            </div>
-
-            <div class="detail-box">
-                <h3>3</h3>
-                <p>Languages Known</p>
-            </div>
-
+            <div class="detail-box"><h3>86.7%</h3><p>Current College Percentage</p></div>
+            <div class="detail-box"><h3>95.17%</h3><p>Class 12 Score</p></div>
+            <div class="detail-box"><h3>L&amp;T</h3><p>Internship Experience</p></div>
+            <div class="detail-box"><h3>3</h3><p>Languages Known</p></div>
         </div>
-
     </div>
-
 </section>
 
-<!-- EDUCATION -->
-
 <section class="section alternate" id="education">
-
     <div class="section-heading">
         <p class="small-heading">MY ACADEMIC BACKGROUND</p>
         <h2>My <span>Education</span></h2>
     </div>
-
     <div class="timeline">
-
         <div class="timeline-item">
             <span class="year">2023 – Present</span>
             <h3>Bachelor of Commerce (B.Com)</h3>
             <h4>Ethiraj College for Women</h4>
             <p>Percentage: 86.7%</p>
         </div>
-
         <div class="timeline-item">
             <span class="year">2022 – 2023</span>
             <h3>Higher Secondary – Class 12</h3>
@@ -670,53 +611,38 @@ footer {
             <p>Score: 95.17%</p>
             <p class="achievement">★ Secured Second Rank in School</p>
         </div>
-
         <div class="timeline-item">
             <span class="year">2021 – 2022</span>
             <h3>Higher Secondary – Class 11</h3>
             <h4>Union Christian Matriculation Higher Secondary School</h4>
             <p>Score: 93.17%</p>
         </div>
-
         <div class="timeline-item">
             <span class="year">2020 – 2021</span>
             <h3>SSLC – Class 10</h3>
             <h4>Union Christian Matriculation Higher Secondary School</h4>
         </div>
-
     </div>
-
 </section>
 
-<!-- EXPERIENCE -->
-
 <section class="section" id="experience">
-
     <div class="section-heading">
         <p class="small-heading">PRACTICAL LEARNING</p>
         <h2>Internship <span>Experience</span></h2>
     </div>
-
     <div class="experience-card">
-
         <div class="experience-top">
-
             <div>
-                <h3>Larsen & Toubro Limited</h3>
-                <p>Finance, Accounts & Internal Audit Department</p>
+                <h3>Larsen &amp; Toubro Limited</h3>
+                <p>Finance, Accounts &amp; Internal Audit Department</p>
             </div>
-
             <span class="experience-tag">Internship</span>
-
         </div>
-
         <p class="experience-intro">
             Gained valuable practical exposure to finance,
             accounting procedures and business operations.
         </p>
-
-        <h4>Key Responsibilities & Learnings</h4>
-
+        <h4>Key Responsibilities &amp; Learnings</h4>
         <ul>
             <li>Reviewed previous year's vouchers and identified errors.</li>
             <li>Provided recommendations based on voucher reviews.</li>
@@ -725,25 +651,17 @@ footer {
             <li>Gained exposure to LMPO cash flow, tenders, quotations,
                 ACE, JCR and an overview of AS 7.</li>
         </ul>
-
     </div>
-
 </section>
 
-<!-- SKILLS -->
-
 <section class="section alternate" id="skills">
-
     <div class="section-heading">
         <p class="small-heading">WHAT I BRING</p>
         <h2>My <span>Skills</span></h2>
     </div>
-
     <div class="skills-grid">
-
         <div class="skill-card">
             <h3>Technical Skills</h3>
-
             <ul>
                 <li>AI Tools – Basic functions and productivity tasks</li>
                 <li>MySQL Server using DBeaver</li>
@@ -754,146 +672,87 @@ footer {
                 <li>Microsoft Word</li>
             </ul>
         </div>
-
         <div class="skill-card">
             <h3>Professional Skills</h3>
-
             <ul>
                 <li>Communication</li>
                 <li>Team Collaboration</li>
                 <li>Time Management</li>
-                <li>Adaptability & Flexibility</li>
+                <li>Adaptability &amp; Flexibility</li>
             </ul>
         </div>
-
         <div class="skill-card">
             <h3>Languages</h3>
-
             <ul>
                 <li>English – Proficient</li>
                 <li>Tamil – Proficient</li>
                 <li>French – Basic</li>
             </ul>
         </div>
-
     </div>
-
 </section>
 
-<!-- CERTIFICATIONS -->
-
 <section class="section" id="certifications">
-
     <div class="section-heading">
         <p class="small-heading">PROFESSIONAL DEVELOPMENT</p>
         <h2>My <span>Certifications</span></h2>
     </div>
-
     <div class="experience-card">
-
         <div class="experience-top">
-
             <div>
                 <h3>Master in Professional Accounting</h3>
                 <p>Apollo Computer Education</p>
             </div>
-
             <span class="experience-tag">Certification</span>
-
         </div>
-
-        <p class="experience-intro">
-            Professional accounting certification.
-        </p>
-
+        <p class="experience-intro">Professional accounting certification.</p>
         <div style="margin-top: 24px; padding-top: 22px; border-top: 1px solid #344364;">
-
             <h3>Diploma in Entrepreneurship Development</h3>
             <p style="color: #38bdf8;">AICTE</p>
-
         </div>
-
         <div style="margin-top: 24px; padding-top: 22px; border-top: 1px solid #344364;">
-
             <h3>Business Analysis &amp; Process Management</h3>
             <p style="color: #38bdf8;">Coursera</p>
-
         </div>
-
     </div>
-
 </section>
 
-<!-- ACTIVITIES -->
-
 <section class="section" id="activities">
-
     <div class="section-heading">
         <p class="small-heading">BEYOND ACADEMICS</p>
-        <h2>Activities & <span>Interests</span></h2>
+        <h2>Activities &amp; <span>Interests</span></h2>
     </div>
-
     <div class="activities-grid">
-
         <div class="activity-card">🤝 Rotaract Club</div>
         <div class="activity-card">❤️ Red Ribbon Club</div>
         <div class="activity-card">💡 E-Cell</div>
         <div class="activity-card">🌍 Alert Golden Army</div>
         <div class="activity-card">📸 Photography</div>
-        <div class="activity-card">🎨 Art & Craft</div>
-        <div class="activity-card">🎬 Photo & Video Editing</div>
+        <div class="activity-card">🎨 Art &amp; Craft</div>
+        <div class="activity-card">🎬 Photo &amp; Video Editing</div>
         <div class="activity-card">🏏 Cricket</div>
         <div class="activity-card">💗 Volunteering</div>
-
     </div>
-
     <p class="activity-note">
         Actively participated in college events, social initiatives
         and donation drives.
     </p>
-
 </section>
 
-<!-- CONTACT -->
-
 <section class="contact-section" id="contact">
-
     <p class="small-heading">LET'S CONNECT</p>
-
     <h2>Have an Opportunity in Mind?</h2>
-
     <p>
         I am always open to learning, connecting with professionals
         and exploring opportunities to grow.
     </p>
-
-    <a href="mailto:sonumonika2005@gmail.com" class="btn primary">
-        Get In Touch
-    </a>
-
+    <a href="mailto:sonumonika2005@gmail.com" class="btn primary">Get In Touch</a>
     <div class="contact-details">
-
-        <p>
-            Email:
-            <a href="mailto:sonumonika2005@gmail.com">
-                sonumonika2005@gmail.com
-            </a>
-        </p>
-
-        <p>
-            Phone:
-            <a href="tel:+919176031088">
-                +91 9176031088
-            </a>
-        </p>
-
+        <p>Email: <a href="mailto:sonumonika2005@gmail.com">sonumonika2005@gmail.com</a></p>
+        <p>Phone: <a href="tel:+919176031088">+91 9176031088</a></p>
         <p>Location: Chennai, India</p>
-
     </div>
-
 </section>
-
-<!-- FOOTER -->
 
 <footer>
     <p>© 2026 Monika M | Designed with Passion and Creativity.</p>
